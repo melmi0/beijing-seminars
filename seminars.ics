@@ -5,6 +5,31 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Beijing Seminars
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
+UID:20261225-ymsc-das@melmi0.github.io
+DTSTART:20261225T080000Z
+DTEND:20261225T093000Z
+SUMMARY:Sayan Das — On Connes Rigidity Conjecture
+LOCATION:Shuangqing B627\, Tsinghua University\, or Zoom via the official n
+ otice
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:On Connes Rigidity Conjecture
+X-SPEAKER:Sayan Das (East China Normal University)
+X-SERIES:YMSC–BIMSA Quantum Information Seminar
+X-ENGLISH:likely
+DESCRIPTION:YMSC–BIMSA Quantum Information Seminar\n\nSayan Das (East Chi
+ na Normal University)\n\nCan one reconstruct a group with property (T) fro
+ m its von Neumann algebra? Das surveys rigidity results and explains a rec
+ ent counterexample.\n\nVery likely English — Das previously spoke on the
+  same conjecture at UC San Diego. This international hybrid series lists t
+ he talk in English without explicitly confirming the spoken language.\n\nh
+ ttps://www.bimsa.cn/talk/60284.html
+URL:https://www.bimsa.cn/talk/60284.html
+SEQUENCE:0
+DTSTAMP:20261224T233044Z
+LAST-MODIFIED:20261224T233044Z
+END:VEVENT
+BEGIN:VEVENT
 UID:20261229-ymsc-xu@melmi0.github.io
 DTSTART:20261229T020000Z
 DTEND:20261229T033000Z
