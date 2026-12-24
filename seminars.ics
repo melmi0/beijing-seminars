@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Beijing Seminars//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Beijing Seminars
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:20261229-ymsc-xu@melmi0.github.io
+DTSTART:20261229T020000Z
+DTEND:20261229T033000Z
+SUMMARY:Kai Xu — From the Chiral Ring to the Mass Gap in Four-Dimensional
+  N=1 Super Yang–Mills Theory
+LOCATION:Jingzhai 304 (静斋)\, Tsinghua University
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:From the Chiral Ring to the Mass Gap in Four-Dimensional N=1 Super 
+ Yang–Mills Theory
+X-SPEAKER:Kai Xu (YMSC)
+X-SERIES:Geometry and Physics Seminar
+X-ENGLISH:likely
+DESCRIPTION:Geometry and Physics Seminar\n\nKai Xu (YMSC)\n\nHow do the qua
+ ntum chiral ring and the supercurrent anomaly constrain the stress tensor 
+ at low energies? Xu presents an argument for a mass gap assuming the conti
+ nuum theory exists.\n\nVery likely English — The series hosts internatio
+ nal speakers and Xu teaches a related YMSC string theory course in English
+ . The seminar notice does not specify the language.\n\nhttps://ymsc.tsingh
+ ua.edu.cn/en/info/1053/3487.htm
+URL:https://ymsc.tsinghua.edu.cn/en/info/1053/3487.htm
+SEQUENCE:0
+DTSTAMP:20261224T103742Z
+LAST-MODIFIED:20261224T103742Z
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-bicmr-meyer@melmi0.github.io
+DTSTART:20261231T023000Z
+DTEND:20261231T033000Z
+SUMMARY:Ralf Meyer — K-Theory through universal algebras and index maps
+LOCATION:Room 29\, Quan Zhai\, BICMR\, Peking University
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:K-Theory through universal algebras and index maps
+X-SPEAKER:Ralf Meyer (University of Göttingen)
+X-SERIES:Symplectic Geometry and Mathematical Physics
+X-ENGLISH:likely
+DESCRIPTION:Symplectic Geometry and Mathematical Physics\n\nRalf Meyer (Uni
+ versity of Göttingen)\n\nMeyer uses universal C*-algebras to study natura
+ l transformations in K-theory and explains what changes for graded algebra
+ s in models of topological insulators.\n\nVery likely English — An inter
+ national BICMR seminar with an English announcement and a visiting lecture
+ r with a record of international lectures on this subject. The host does n
+ ot explicitly specify the language.\n\nhttps://bicmr.pku.edu.cn/content/sh
+ ow/49-4106.html?catid=KiQhKyYs
+URL:https://bicmr.pku.edu.cn/content/show/49-4106.html?catid=KiQhKyYs
+SEQUENCE:0
+DTSTAMP:20261224T103742Z
+LAST-MODIFIED:20261224T103742Z
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-ymsc-zhang@melmi0.github.io
+DTSTART:20261231T053000Z
+DTEND:20261231T063000Z
+SUMMARY:Xianghang Zhang — Asymptotic Symmetries from String Field Theory
+LOCATION:Shuangqing Complex\, Building A\, B627\, Tsinghua University
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:Asymptotic Symmetries from String Field Theory
+X-SPEAKER:Xianghang Zhang (Nagoya University)
+X-SERIES:ADS Seminar
+X-ENGLISH:likely
+DESCRIPTION:ADS Seminar\n\nXianghang Zhang (Nagoya University)\n\nZhang der
+ ives the asymptotic symmetry algebra of a string background with NS flux a
+ nd compares its central charges with the Brown–Henneaux prediction.\n\nV
+ ery likely English — The ADS series regularly hosts international speake
+ rs\, including Philip Argyres and Andrew Neitzke. This visiting talk is an
+ nounced in English\, with no explicit language statement.\n\nhttps://ymsc.
+ tsinghua.edu.cn/en/info/1053/3050.htm
+URL:https://ymsc.tsinghua.edu.cn/en/info/1053/3050.htm
+SEQUENCE:0
+DTSTAMP:20261224T103742Z
+LAST-MODIFIED:20261224T103742Z
+END:VEVENT
+END:VCALENDAR
