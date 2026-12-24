@@ -5,6 +5,29 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Beijing Seminars
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
+UID:20261225-bimsa-sheshmani@melmi0.github.io
+DTSTART:20261225T015000Z
+DTEND:20261225T041500Z
+SUMMARY:Artan Sheshmani — Donaldson-Thomas and Gromov-Witten theories
+LOCATION:Shuimo-LG16\, Beijing
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:Donaldson-Thomas and Gromov-Witten theories
+X-SPEAKER:Artan Sheshmani (BIMSA)
+X-SERIES:BIMSA graduate course
+X-ENGLISH:confirmed
+DESCRIPTION:BIMSA graduate course\n\nArtan Sheshmani (BIMSA)\n\nRegular Fri
+ day class per the published timetable. The syllabus includes the GW/DT cor
+ respondence and modularity for K3-fibered threefolds. No separate session 
+ topic is listed.\n\nEnglish confirmed — BIMSA explicitly lists English a
+ s the course language.\n\nhttps://www.bimsa.cn/research_detail/DonandGroth
+ e.html
+URL:https://www.bimsa.cn/research_detail/DonandGrothe.html
+SEQUENCE:0
+DTSTAMP:20261224T233158Z
+LAST-MODIFIED:20261224T233158Z
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-ymsc-das@melmi0.github.io
 DTSTART:20261225T080000Z
 DTEND:20261225T093000Z
