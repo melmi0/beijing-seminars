@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A curated calendar of mathematics and theoretical physics talks in Beijing. Subscribe for upcoming seminars at Tsinghua, PKU and beyond.">
+<title>Beijing Seminars · Mathematics and theoretical physics</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132d43;--red:#a73420;--paper:#faf9f4;--line:#ced3cd;--quiet:#485e6b}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main,header,footer{width:min(1080px,90%);margin:auto}
+header,nav,footer,.row,.actions,.when,.titlebar{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+header,footer,.titlebar{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid var(--ink)}
+header span,.small,time,.tag{font:600 12px/1.45 ui-monospace,monospace;letter-spacing:.075em;text-transform:uppercase}
+header span{display:flex;align-items:center;gap:10px}
+.mark{display:inline-grid;place-items:center;width:38px;height:38px;background:var(--red);color:white;font:700 21px Georgia,serif}
+a{color:inherit;text-underline-offset:4px}
+a:hover,summary:hover{color:var(--red)}
+header a,footer a{font-size:14px}
+.hero{display:grid;grid-template-columns:1.65fr 1fr;align-items:center;gap:12px;padding:48px 0}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.date{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.1}
+h1{font-size:clamp(42px,6.7vw,83px);letter-spacing:-.055em}
+.hero p{font-size:clamp(17px,2vw,21px);margin:12px 0 24px;color:var(--quiet)}
+svg{width:100%;display:block}
+button,.subscribe,input{font:inherit;color:inherit}
+button,.subscribe{border:1px solid var(--ink);background:transparent;padding:11px 18px;font-size:14px;cursor:pointer;border-radius:4px;font-weight:600;text-decoration:none}
+.subscribe,button:hover{background:var(--ink);color:white}
+.subscribe:hover{background:var(--red);border-color:var(--red);color:white}
+.actions{gap:10px}
+#feed{padding:1.25rem;background:#ecf0ed;border-top:1px solid var(--line);margin-bottom:28px}
+input{border:1px solid #77868b;background:white;padding:10px;width:min(100%,550px);font:14px monospace}
+#feed p{font-size:14px;margin-top:.6rem}
+h2{font-size:34px;letter-spacing:-.03em}
+.titlebar{border-bottom:2px solid var(--ink);padding-bottom:15px}
+.small,.tag{color:var(--quiet)}
+article{display:grid;grid-template-columns:122px 1fr;gap:28px;border-bottom:1px solid var(--line);padding:30px 0}
+.date{display:block;font-size:46px;letter-spacing:-.04em}
+time,.series{color:var(--red)}
+.when,.series{font-size:14px;font-weight:600}
+.when{gap:5px 15px;margin-bottom:12px}
+.when span+span{color:var(--quiet);font-weight:450}
+h3{font-size:clamp(23px,3vw,32px);max-width:850px;line-height:1.19;letter-spacing:-.018em}
+.speaker{margin:10px 0 5px;font-weight:600}
+.series{font-weight:500}
+details{margin-top:14px}
+summary{cursor:pointer;font-size:14px;font-weight:550}
+details p,.info{max-width:750px;font-size:15px;color:var(--quiet);margin:.7rem 0}
+.row{justify-content:space-between;gap:8px}
+.tag{font-size:11px;letter-spacing:.04em;color:#784119}
+#list:empty{display:none}
+#notice{padding:24px 0}
+#archive{margin-top:25px}
+#archive>summary{font-size:17px}
+footer{margin-top:48px;border-top:1px solid var(--ink);padding:22px 0 36px;color:var(--quiet)}
+footer p{max-width:680px;font-size:14px}
+:focus-visible{outline:3px solid #c65b19;outline-offset:4px}
+@media(max-width:680px){.hero{grid-template-columns:1fr;padding:34px 0}.hero svg{display:none}header{gap:8px}header span{font-size:10px}.mark{width:30px;height:30px}article{grid-template-columns:1fr;gap:10px;padding:23px 0}.date{font:inherit;display:inline;letter-spacing:inherit;margin-right:7px}time{font-size:15px}h2{font-size:27px}.titlebar{gap:6px}.when{margin-bottom:9px}.actions a,.actions button{padding:11px 12px}.row{align-items:start;flex-direction:column}.hero p{max-width:320px}}
+</style>
+<header><span><b class="mark" aria-hidden="true">京</b> Beijing · China</span><a href="#schedule">Schedule ↓</a></header>
+<main>
+<section class="hero">
+<div><h1>Beijing Seminars</h1>
+<p>Mathematics &amp; theoretical physics</p>
+<div class="actions"><button class="subscribe" id="toggle" aria-expanded="false" aria-controls="feed">Subscribe to calendar</button><button id="copy">Copy feed link</button></div></div>
+<svg viewBox="0 0 400 230" aria-hidden="true" id="surface"></svg>
+</section>
+<section id="feed" hidden><label for="url"><strong>Calendar subscription URL</strong></label>
+<div class="actions"><input readonly id="url" aria-label="Calendar subscription URL"><a href="seminars.ics">Download .ics</a></div>
+<p>In Google Calendar on a computer, choose Other calendars → + → From URL. Paste this address and select Add calendar. Repeat for each account. A downloaded file is a one-time snapshot.</p>
+<p>Subscriptions refresh on your calendar provider’s schedule. Check the official notice before travelling.</p></section>
+<section id="schedule"><div class="titlebar"><h2>Upcoming talks</h2><span class="small">Beijing time · UTC+8</span></div>
+<p id="notice" role="status">Loading the schedule…</p><div id="list"></div></section>
+<details id="archive" hidden><summary>Past talks</summary><div id="past"></div></details>
+</main>
+<footer><p>Independent selection of talks expected to be in English. “Very likely English” indicates an inference. Expand a talk for the evidence and official announcement.</p><a href="https://github.com/melmi0/beijing-seminars">GitHub ↗</a></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+for(let i=0;i<34;i++){
+  const e=document.createElementNS('http://www.w3.org/2000/svg','ellipse');
+  for(const [k,v] of Object.entries({cx:200+86*Math.sin(i*Math.PI/33-.5*Math.PI),cy:115,rx:96,ry:39,transform:'rotate('+(i*5.2-85)+' '+(200+86*Math.sin(i*Math.PI/33-.5*Math.PI))+' 115)',stroke:i===16||i===17?'#a73420':'#284b60',fill:'none','stroke-width':i===16||i===17?1.8:.85}))e.setAttribute(k,v);
+  $('surface').append(e);
+}
+$('url').value=new URL('seminars.ics',location.href).href;
+function showFeed(visible){$('feed').hidden=!visible;$('toggle').setAttribute('aria-expanded',String(visible))}
+$('toggle').onclick=()=>showFeed($('feed').hidden);
+$('url').onclick=()=>$('url').select();
+$('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText($('url').value);$('copy').textContent='Link copied ✓';setTimeout(()=>$('copy').textContent='Copy feed link',2200)}
+ catch{showFeed(true);$('url').focus();$('url').select()}
+};
+function parse(text){
+ const flat=text.replace(/\r?\n[ \t]/g,'').replace(/\r/g,'').trim();
+ if(!flat.startsWith('BEGIN:VCALENDAR\n')||!flat.endsWith('END:VCALENDAR'))throw Error('Calendar unavailable');
+ return flat.split('BEGIN:VEVENT\n').slice(1).map(block=>{
+   const e={};
+   for(const line of block.split('\nEND:VEVENT')[0].split('\n')){
+     const i=line.indexOf(':');
+     e[line.slice(0,i)]=line.slice(i+1).replace(/\\([nN,;\\])/g,(_,x)=>x.toLowerCase()==='n'?'\n':x);
+   }
+   for(const k of ['DTSTART','DTEND']){
+     e[k]=new Date(e[k].replace(/^(....)(..)(..)T(..)(..)(..)Z$/,'$1-$2-$3T$4:$5:$6Z'));
+     if(!Number.isFinite(+e[k]))throw Error('Unexpected date');
+   }
+   return e;
+ }).sort((a,b)=>a.DTSTART-b.DTSTART);
+}
+const format=(d,opt)=>d.toLocaleString('en-GB',{timeZone:'Asia/Shanghai',...opt});
+const hm=d=>format(d,{hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+function add(parent,tag,value='',cls=''){
+ const el=document.createElement(tag);el.textContent=value;el.className=cls;parent.append(el);return el;
+}
+function render(e,target){
+ const article=add(target,'article'),date=add(article,'time'),body=add(article,'div');
+ date.dateTime=e.DTSTART.toISOString();
+ add(date,'span',format(e.DTSTART,{day:'2-digit'}),'date');
+ date.append(format(e.DTSTART,{month:'short',year:'numeric'})+' · '+format(e.DTSTART,{weekday:'short'}));
+ const when=add(body,'div','','when');
+ add(when,'span',hm(e.DTSTART)+'–'+hm(e.DTEND));add(when,'span',e.LOCATION);
+ const cancelled=e.STATUS==='CANCELLED';
+ add(body,'h3',(cancelled?'Cancelled · ':'')+e['X-TITLE']);
+ add(body,'p',e['X-SPEAKER'],'speaker');
+ const row=add(body,'div','','row');
+ add(row,'span',e['X-SERIES'],'series');
+ add(row,'span',e['X-ENGLISH']==='confirmed'?'English confirmed':'Very likely English','tag');
+ const detail=add(body,'details');add(detail,'summary','About the talk & source');
+ for(const p of e.DESCRIPTION.split('\n\n').slice(2,-1))add(detail,'p',p);
+ if(/^https:\/\//.test(e.URL))add(detail,'a','Official announcement ↗').href=e.URL;
+}
+async function load(){
+ try{
+ const response=await fetch('seminars.ics',{cache:'no-cache'});
+ if(!response.ok)throw Error();
+ const all=parse(await response.text()), now=Date.now();
+ const future=all.filter(e=>e.DTEND>now),past=all.filter(e=>e.DTEND<=now).reverse();
+ $('list').replaceChildren();$('past').replaceChildren();
+ future.forEach(e=>render(e,$('list')));past.forEach(e=>render(e,$('past')));
+ $('archive').hidden=!past.length;
+ $('notice').hidden=!!future.length;
+ $('notice').textContent='No upcoming talks are listed yet. Subscribe for the next announcements.';
+ }catch{$('notice').hidden=false;$('notice').textContent='The schedule could not load. Refresh the page or open the calendar link above.'}
+}
+load();
+</script>
+</html>
