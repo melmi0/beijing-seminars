@@ -79,6 +79,54 @@ DTSTAMP:20261224T103742Z
 LAST-MODIFIED:20261224T103742Z
 END:VEVENT
 BEGIN:VEVENT
+UID:20261229-bimsa-ju@melmi0.github.io
+DTSTART:20261229T055000Z
+DTEND:20261229T075000Z
+SUMMARY:Xin-Xiang Ju — Not All Holographic Entropy Inequalities Are Free 
+ of Area Law Ultraviolet Divergences
+LOCATION:BIMSA A3-4-301\, Huairou\, or Zoom via the official notice
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:Not All Holographic Entropy Inequalities Are Free of Area Law Ultra
+ violet Divergences
+X-SPEAKER:Xin-Xiang Ju (Tsinghua University)
+X-SERIES:BIMSA Quantum Fields and Strings Group Seminar
+X-ENGLISH:likely
+DESCRIPTION:BIMSA Quantum Fields and Strings Group Seminar\n\nXin-Xiang Ju 
+ (Tsinghua University)\n\nA counterexample shows how area-law divergences c
+ an survive in inequalities defining the holographic entropy cone.\n\nVery 
+ likely English — The series regularly hosts international speakers. Ju p
+ resented on holographic entropy at Gauge Gravity Duality 2024.\n\nhttps://
+ www.bimsa.cn/talk/58447.html
+URL:https://www.bimsa.cn/talk/58447.html
+SEQUENCE:0
+DTSTAMP:20261227T233643Z
+LAST-MODIFIED:20261227T233643Z
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-bimsa-donovan@melmi0.github.io
+DTSTART:20261230T073000Z
+DTEND:20261230T090000Z
+SUMMARY:Will Donovan — D-equivalence for hyperkähler varieties of genera
+ lized Kummer type
+LOCATION:BIMSA A7-101\, Huairou\, or Zoom via the official notice
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:D-equivalence for hyperkähler varieties of generalized Kummer type
+X-SPEAKER:Will Donovan (YMSC and BIMSA)
+X-SERIES:GRASP Seminar
+X-ENGLISH:likely
+DESCRIPTION:GRASP Seminar\n\nWill Donovan (YMSC and BIMSA)\n\nDonovan expla
+ ins why birational hyperkähler varieties of generalized Kummer type have 
+ equivalent derived categories.\n\nVery likely English — GRASP hosts inte
+ rnational speakers. Math-Net lists Donovan’s recorded lecture on flops a
+ nd variation of GIT in English.\n\nhttps://www.bimsa.cn/talk/59237.html
+URL:https://www.bimsa.cn/talk/59237.html
+SEQUENCE:0
+DTSTAMP:20261227T233643Z
+LAST-MODIFIED:20261227T233643Z
+END:VEVENT
+BEGIN:VEVENT
 UID:20261231-bicmr-meyer@melmi0.github.io
 DTSTART:20261231T023000Z
 DTEND:20261231T033000Z
@@ -104,6 +152,31 @@ DTSTAMP:20261224T103742Z
 LAST-MODIFIED:20261224T103742Z
 END:VEVENT
 BEGIN:VEVENT
+UID:20261231-bimsa-shi@melmi0.github.io
+DTSTART:20261231T023000Z
+DTEND:20261231T040000Z
+SUMMARY:Bowen Shi — Defining Quantum Phases from a Local Ball: The Entang
+ lement Bootstrap
+LOCATION:BIMSA A3-3-301\, Huairou\, or Zoom via the official notice
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:Defining Quantum Phases from a Local Ball: The Entanglement Bootstr
+ ap
+X-SPEAKER:Bowen Shi (BIMSA)
+X-SERIES:BIMSA–Tsinghua Quantum Symmetry Seminar
+X-ENGLISH:likely
+DESCRIPTION:BIMSA–Tsinghua Quantum Symmetry Seminar\n\nBowen Shi (BIMSA)\
+ n\nShi asks how local entanglement data recover anyons\, fusion spaces and
+  the chiral central charge of a gapped phase.\n\nVery likely English — S
+ hi taught a related BIMSA course in English and spoke on the entanglement 
+ bootstrap for the Simons Collaboration on Ultra-Quantum Matter.\n\nhttps:/
+ /www.bimsa.cn/talk/61913.html
+URL:https://www.bimsa.cn/talk/61913.html
+SEQUENCE:0
+DTSTAMP:20261227T233643Z
+LAST-MODIFIED:20261227T233643Z
+END:VEVENT
+BEGIN:VEVENT
 UID:20261231-ymsc-zhang@melmi0.github.io
 DTSTART:20261231T053000Z
 DTEND:20261231T063000Z
@@ -126,5 +199,137 @@ URL:https://ymsc.tsinghua.edu.cn/en/info/1053/3050.htm
 SEQUENCE:0
 DTSTAMP:20261224T103742Z
 LAST-MODIFIED:20261224T103742Z
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-bimsa-sheshmani@melmi0.github.io
+DTSTART:20261231T070000Z
+DTEND:20261231T080000Z
+SUMMARY:Artan Sheshmani — Surface sheaves on Calabi Yau threefolds and S-
+ duality modularity conjecture\, a complete proof!
+LOCATION:BIMSA A6-101\, Huairou\, or Zoom via the official notice
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:Surface sheaves on Calabi Yau threefolds and S-duality modularity c
+ onjecture\, a complete proof!
+X-SPEAKER:Artan Sheshmani (BIMSA)
+X-SERIES:BIMSA AG Seminar
+X-ENGLISH:likely
+DESCRIPTION:BIMSA AG Seminar\n\nArtan Sheshmani (BIMSA)\n\nSheshmani relate
+ s quintic sheaf counts to a weight −3/2 modular form using K3 degenerati
+ ons\, Noether–Lefschetz theory and a period identity.\n\nVery likely Eng
+ lish — Sheshmani teaches Donaldson–Thomas and Gromov–Witten theories
+  in English at BIMSA and the series hosts international speakers.\n\nhttps
+ ://www.bimsa.cn/talk/61770.html
+URL:https://www.bimsa.cn/talk/61770.html
+SEQUENCE:0
+DTSTAMP:20261227T233643Z
+LAST-MODIFIED:20261227T233643Z
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-ymsc-xu-superstrings@melmi0.github.io
+DTSTART:20261231T072000Z
+DTEND:20261231T085500Z
+SUMMARY:Kai Xu — Geometry and Physics of Superstring Theory
+LOCATION:Shuangqing B627\, Tsinghua University
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:Geometry and Physics of Superstring Theory
+X-SPEAKER:Kai Xu (YMSC)
+X-SERIES:YMSC course
+X-ENGLISH:confirmed
+DESCRIPTION:YMSC course\n\nKai Xu (YMSC)\n\nThe course connects Calabi–Ya
+ u compactification with mirror symmetry\, dualities and branes.\n\nEnglish
+  confirmed — The YMSC syllabus explicitly lists English as the teaching 
+ language.\n\nhttps://ymsc.tsinghua.edu.cn/en/info/1047/4019.htm
+URL:https://ymsc.tsinghua.edu.cn/en/info/1047/4019.htm
+SEQUENCE:0
+DTSTAMP:20261227T233643Z
+LAST-MODIFIED:20261227T233643Z
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-ymsc-budur@melmi0.github.io
+DTSTART:20270106T015000Z
+DTEND:20270106T032500Z
+SUMMARY:Nero Budur — Loop spaces in algebraic geometry
+LOCATION:Shuangqing Complex\, Building A\, Room 304\, Tsinghua University
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:Loop spaces in algebraic geometry
+X-SPEAKER:Nero Budur (KU Leuven)
+X-SERIES:YMSC mini-course
+X-ENGLISH:confirmed
+DESCRIPTION:YMSC mini-course\n\nNero Budur (KU Leuven)\n\nThe course constr
+ ucts mirrors of log Calabi–Yau varieties from formal loops and compares 
+ loop cohomology with symplectic cohomology.\n\nEnglish confirmed — The Y
+ MSC mini-course notice specifies English as the teaching language.\n\nhttp
+ s://ymsc.tsinghua.edu.cn/en/info/1050/4121.htm
+URL:https://ymsc.tsinghua.edu.cn/en/info/1050/4121.htm
+SEQUENCE:0
+DTSTAMP:20261227T233643Z
+LAST-MODIFIED:20261227T233643Z
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-ymsc-xu-superstrings@melmi0.github.io
+DTSTART:20270107T072000Z
+DTEND:20270107T085500Z
+SUMMARY:Kai Xu — Geometry and Physics of Superstring Theory
+LOCATION:Shuangqing B627\, Tsinghua University
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:Geometry and Physics of Superstring Theory
+X-SPEAKER:Kai Xu (YMSC)
+X-SERIES:YMSC course
+X-ENGLISH:confirmed
+DESCRIPTION:YMSC course\n\nKai Xu (YMSC)\n\nThe course connects Calabi–Ya
+ u compactification with mirror symmetry\, dualities and branes.\n\nEnglish
+  confirmed — The YMSC syllabus explicitly lists English as the teaching 
+ language.\n\nhttps://ymsc.tsinghua.edu.cn/en/info/1047/4019.htm
+URL:https://ymsc.tsinghua.edu.cn/en/info/1047/4019.htm
+SEQUENCE:0
+DTSTAMP:20261227T233643Z
+LAST-MODIFIED:20261227T233643Z
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-bimsa-sheshmani-dt-gw@melmi0.github.io
+DTSTART:20270108T015000Z
+DTEND:20270108T041500Z
+SUMMARY:Artan Sheshmani — Donaldson-Thomas and Gromov-Witten theories
+LOCATION:Shuimo-LG16\, Beijing
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:Donaldson-Thomas and Gromov-Witten theories
+X-SPEAKER:Artan Sheshmani (BIMSA)
+X-SERIES:BIMSA course
+X-ENGLISH:confirmed
+DESCRIPTION:BIMSA course\n\nArtan Sheshmani (BIMSA)\n\nThe course treats vi
+ rtual classes and curve and sheaf counts\, including modularity for K3-fib
+ red threefolds.\n\nEnglish confirmed — BIMSA lists English as the course
+  language.\n\nhttps://www.bimsa.cn/research_detail/DonandGrothe.html
+URL:https://www.bimsa.cn/research_detail/DonandGrothe.html
+SEQUENCE:0
+DTSTAMP:20261227T233643Z
+LAST-MODIFIED:20261227T233643Z
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-ymsc-budur@melmi0.github.io
+DTSTART:20270108T015000Z
+DTEND:20270108T032500Z
+SUMMARY:Nero Budur — Loop spaces in algebraic geometry
+LOCATION:Shuangqing Complex\, Building A\, Room 304\, Tsinghua University
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:Loop spaces in algebraic geometry
+X-SPEAKER:Nero Budur (KU Leuven)
+X-SERIES:YMSC mini-course
+X-ENGLISH:confirmed
+DESCRIPTION:YMSC mini-course\n\nNero Budur (KU Leuven)\n\nThe course constr
+ ucts mirrors of log Calabi–Yau varieties from formal loops and compares 
+ loop cohomology with symplectic cohomology.\n\nEnglish confirmed — The Y
+ MSC mini-course notice specifies English as the teaching language.\n\nhttp
+ s://ymsc.tsinghua.edu.cn/en/info/1050/4121.htm
+URL:https://ymsc.tsinghua.edu.cn/en/info/1050/4121.htm
+SEQUENCE:0
+DTSTAMP:20261227T233643Z
+LAST-MODIFIED:20261227T233643Z
 END:VEVENT
 END:VCALENDAR
