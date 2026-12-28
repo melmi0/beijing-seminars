@@ -104,6 +104,30 @@ DTSTAMP:20261227T233643Z
 LAST-MODIFIED:20261227T233643Z
 END:VEVENT
 BEGIN:VEVENT
+UID:20261230-ymsc-rongge-xu@melmi0.github.io
+DTSTART:20261230T053000Z
+DTEND:20261230T063000Z
+SUMMARY:Rongge Xu — Higher Morita Theory and the Structure of Topological
+  Defects
+LOCATION:Shuangqing Complex\, Building A\, B627\, Tsinghua University
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:Higher Morita Theory and the Structure of Topological Defects
+X-SPEAKER:Rongge Xu (YMSC)
+X-SERIES:ADS Seminar
+X-ENGLISH:likely
+DESCRIPTION:ADS Seminar\n\nRongge Xu (YMSC)\n\nXu uses higher Morita theory
+  to describe how topological defects fuse and how successive condensations
+  arise in string-net models.\n\nVery likely English — ADS regularly host
+ s international speakers. Xu presented related work with English slides at
+  the joint SUSTech–Nagoya workshop on quantum science.\n\nhttps://ymsc.t
+ singhua.edu.cn/en/info/1053/3050.htm
+URL:https://ymsc.tsinghua.edu.cn/en/info/1053/3050.htm
+SEQUENCE:0
+DTSTAMP:20261228T232953Z
+LAST-MODIFIED:20261228T232953Z
+END:VEVENT
+BEGIN:VEVENT
 UID:20261230-bimsa-donovan@melmi0.github.io
 DTSTART:20261230T073000Z
 DTEND:20261230T090000Z
