@@ -271,6 +271,30 @@ DTSTAMP:20261227T233643Z
 LAST-MODIFIED:20261227T233643Z
 END:VEVENT
 BEGIN:VEVENT
+UID:20261231-amss-lagarde@melmi0.github.io
+DTSTART:20261231T073000Z
+DTEND:20261231T090000Z
+SUMMARY:Lucas Lagarde — Degree three unramified cohomology over non-close
+ d fields and Noether’s problem
+LOCATION:Room 1013\, Siyuan Building\, AMSS\, Beijing
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TITLE:Degree three unramified cohomology over non-closed fields and Noeth
+ er’s problem
+X-SPEAKER:Lucas Lagarde (Leibniz Universität Hannover)
+X-SERIES:AMSS seminar
+X-ENGLISH:confirmed
+DESCRIPTION:AMSS seminar\n\nLucas Lagarde (Leibniz Universität Hannover)\n
+ \nLagarde uses degree-three unramified cohomology to detect failures of ra
+ tionality over the rationals for generalized quaternion groups.\n\nEnglish
+  confirmed — The AMSS notice explicitly lists English as the language.\n
+ \nhttps://amss.cas.cn/mzxsbg/202612/t20261228_8330802.html
+URL:https://amss.cas.cn/mzxsbg/202612/t20261228_8330802.html
+SEQUENCE:0
+DTSTAMP:20261230T233647Z
+LAST-MODIFIED:20261230T233647Z
+END:VEVENT
+BEGIN:VEVENT
 UID:20270106-ymsc-budur@melmi0.github.io
 DTSTART:20270106T015000Z
 DTEND:20270106T032500Z
